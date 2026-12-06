@@ -17,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from run import Store  # noqa: E402
+from run_dataset import Store  # noqa: E402
 
 pd.set_option("display.width", 200, "display.max_columns", 30, "display.max_colwidth", 70)
 
