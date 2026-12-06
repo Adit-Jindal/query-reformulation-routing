@@ -5,7 +5,7 @@ run_D.py -- workstream D: confirmatory statistics + final tables. Run locally fr
   python run_D.py --smoke                      # fast wiring check (B=300, ridge only, within only, no tuning)
   python run_D.py --stores store/scifact store/trec-covid store/nfcorpus store/fiqa store/webis-touche2020
 
-Pre-registered choices (edit PREREG.md if you change any; do NOT change after seeing results):
+Pre-registered choices:
   primary router   = dense retriever, GBR, within-dataset protocol, iteration 3, lambda=0, nDCG@10
   confirmation     = BM25, plus ridge and leave-one-dataset-out variants
   primary pooled   = macro-average over datasets (others reported)
@@ -328,7 +328,7 @@ README = """# D_stats: confirmatory statistics
 
 Commit: {commit} | seed {seed} | bootstrap B={B}
 
-## Hypotheses (fixed before running; see PREREG.md)
+## Hypotheses (fixed before running)
 - H1 (primary): iteration-3 router > Const on nDCG@10. H2 (primary): router > best-fixed. H3 (descriptive): action - a0 and oracle - a0.
 - Primary router: {primary}. Others (BM25, ridge, lodo) are confirmation.
 - Secondary: same contrasts on MAP@100 and Recall@100 (primary router only; exploratory, Holm and BH columns labelled separately).
